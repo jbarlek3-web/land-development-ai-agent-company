@@ -4,6 +4,8 @@
 
 Everything needed to set up a land development AI agent company of any size: Small Local, Regional, or Enterprise / National, on Grok Bot, OpenMausBot, or Microsoft Copilot.
 
+**Free.** All three land development teams in this package are free.
+
 **Developer's Note:** These templates were designed to be used with any bot team. The developer uses Grok Bot for his deployed and active 32-agent team.
 
 ## Start here
@@ -37,4 +39,3 @@ Everything needed to set up a land development AI agent company of any size: Sma
 - Human approval is required before outreach, any offer or terms, a contract, earnest money, a payment, a filing, or a closing.
 - Every figure must trace to a source with a date, or be marked unverified.
 - Agents track, coordinate, research, and prepare. They do not act as licensed engineers, surveyors, environmental professionals, lawyers, brokers, or financial advisers.
-- Enterprise templates carry no price in this package. Enterprise scope is set in a meeting, then quoted.

@@ -207,8 +207,8 @@
 | 06-operational-templates/csv/suppression.csv | 137 |
 | 06-operational-templates/csv/tasks-approvals.csv | 165 |
 | 06-operational-templates/csv/underwriting.csv | 348 |
-| README.docx | 38155 |
-| README.md | 3129 |
+| README.docx | 38193 |
+| README.md | 3093 |
 | assets/ai-agent-land-development-logo.jpg | 455125 |
 | MANIFEST.md | generated |
 | VERIFICATION-REPORT.md | generated |
