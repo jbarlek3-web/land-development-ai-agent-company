@@ -1,0 +1,1 @@
+underwriting_id,opportunity_id,parcel_key,track,model_name,model_version,yield_low,yield_high,revenue_basis,revenue_amount,horizontal_cost,soft_cost,carry_cost,disposition_cost,contingency,required_profit,maximum_raw_land_value,recommended_price,recommended_terms,downside_case,assumptions,unknowns,recommendation,approval_id,reviewer,review_date

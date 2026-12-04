@@ -1,0 +1,5 @@
+name: "blue_line_land"
+title: "Blue-Line Land — Challenged-Constraint Parcels"
+description: "Finds land parcels everyone passed on because a mapped constraint makes them look unbuildable — a blue line, an easement, a flood zone, a buffer, a wetland — and tests whether that constraint is wrong on the ground, so a dead lot can become a deal. Works in any state or market the operator names."
+category: "Work and knowledge"
+include_in_prompt: false
